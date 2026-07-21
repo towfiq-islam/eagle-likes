@@ -41,9 +41,7 @@ export default function Home() {
         <PackageCard />
         <Brand />
         <WhyEagleLikes />
-        {/* 
-        
-      
+
         <SocialMediaGrowth />
         <HowItWorks />
         <WhyImportant />
@@ -51,7 +49,7 @@ export default function Home() {
         <YourPrivacy />
         <TrustedBy />
         <BenefitsOfBuying />
-        <FAQ /> */}
+        <FAQ />
       </div>
     </main>
   );
